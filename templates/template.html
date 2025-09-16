@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista con Jinja2</title>
+</head>
+<body>
+    <h1>Mi Lista de Elementos</h1>
+    
+    <ul>
+        {% for item in items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    
+    <!-- También puedes usar listas ordenadas -->
+    <h2>Lista Ordenada</h2>
+    <ol>
+        {% for elemento in elementos %}
+        <li>{{ elemento.nombre }} - {{ elemento.descripcion }}</li>
+        {% endfor %}
+    </ol>
+</body>
+</html>
